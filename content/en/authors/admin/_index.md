@@ -56,7 +56,7 @@ title:
 education: 
 #  - school: University of California
 #    location: Berkeley  CA  USA
-#    period: 08/2024-05/2026
+#    period: 08/2024-08/2026
 #    desc: |
 #      - M.S., Civil and Environmental Engineering, GPA: 4.0/4.0                                                                       
 #      - Advisor: Prof. Baoxia Mi, Wood-Calvert Chair in Engineering, UC Berkeley
@@ -83,17 +83,18 @@ src="images/avatar.jpg"
 desc="Ph.D. Student <br> University of California, Berkeley"
 >}}
 
-Hi! I'm Yujia (Jasmine), a Ph.D. student in Civil and Environmental Engineering at the University of California, Berkeley, working with [Prof. Baoxia Mi](https://ce.berkeley.edu/people/faculty/mi). My research focuses on solar evaporation for nutrient recovery, particularly ammonia recovery, and on scaling these systems from laboratory experiments toward practical applications.
+Growing up near Shennongjia National Park and the Yangtze River in China, I developed a love of nature alongside an awareness of how industry can reshape it. Those early impressions drew me to environmental engineering, with the hope of helping communities thrive while protecting the water and landscapes that sustain them.
 
-I grew up near Shennongjia National Park and the Yangtze River in China. A love of nature, together with seeing how industrial activity affects local environments, drew me to environmental engineering. I want my work to help protect water resources and support the communities that depend on them.
+Today, that motivation guides my Ph.D. research in Civil and Environmental Engineering at UC Berkeley with [Prof. Baoxia Mi](https://ce.berkeley.edu/people/faculty/mi), alongside minors in Materials Science and Mechanical Engineering. My work focuses on solar evaporation for nutrient recovery, particularly ammonia recovery, and scaling these systems toward practical use. The challenge of turning a laboratory idea into something useful beyond the lab is what keeps me curious.
 
-I'm interested in work in water and wastewater treatment, environmental consulting, and sustainability, where I can apply my experience in experimental research, data analysis, and project coordination. My broader interests include membrane technologies for drinking water treatment and resource recovery, and the use of AI and digital twins in environmental engineering and public health. I'm also keen to explore how engineering can support ESG goals and decarbonization toward carbon neutrality.
+That connection between research and practice also draws me to work in water and wastewater treatment, environmental consulting, and sustainability. My broader interests include membrane technologies for drinking water treatment and resource recovery, alongside AI and digital twins for environmental engineering and public health. Across these interests, I hope to contribute to practical environmental solutions that support ESG goals and a transition toward carbon neutrality.
 
-Outside the lab, I enjoy yoga and dancing, and host academic livestreams on [Bilibili](https://space.bilibili.com/359483232) to exchange ideas with researchers from different backgrounds. I welcome opportunities to learn from and collaborate with people across research and industry. [Let's connect](https://www.linkedin.com/in/yujia-w-bba75b306/) and work toward a cleaner, more sustainable world.
+Outside the lab, there is room for movement and conversation: yoga, dancing, and academic livestreams on [Bilibili](https://space.bilibili.com/359483232), where I exchange ideas with researchers from different backgrounds. Good ideas often grow through these encounters. [Let’s connect](https://www.linkedin.com/in/yujia-w-bba75b306/), learn from one another, and work toward a cleaner, more sustainable world.
 
 ## &nbsp;
 ## Education
 
 **Ph.D.** in Civil and Environmental Engineering, University of California, Berkeley (08/2026–Present)<br>
-**M.S.** in Civil and Environmental Engineering, University of California, Berkeley (2026)<br>
+Minors: Materials Science and Mechanical Engineering<br>
+**M.S.** in Civil and Environmental Engineering, University of California, Berkeley (08/2024–08/2026)<br>
 **B.E.** in Environmental Engineering, Hubei University (2020)
