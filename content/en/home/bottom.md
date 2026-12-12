@@ -24,7 +24,7 @@ email_text:
 links:
 
   - name: "linkedin"
-    url: "https://www.linkedin.com/in/yujia-wan-bba75b306/"  
+    url: "https://www.linkedin.com/in/yujia-w-bba75b306/"
     icon: "fab fa-linkedin"
 
   - name: "email"
