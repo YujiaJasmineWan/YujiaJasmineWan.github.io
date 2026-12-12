@@ -19,9 +19,9 @@ main:
     weight: 50
 
 
-#  - name: Work
-#    url: 'work'
-#    weight: 70
+  - name: Work
+    url: 'work'
+    weight: 70
 
 
   - name: Publications
