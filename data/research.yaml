@@ -1,32 +1,30 @@
 - group: "***Instructed by Prof. Baoxia Mi, University of California, Berkeley***"
   titles:
-    - title: "Project 1: Electrified Membrane for Cr (VI) Reduction"
+    - title: "Project 1: Solar-Driven Ammonia Recovery at Scale"
       table:
         - name: "**2025-Present**"
           value: |
-            **Electrified Porous Membrane System for Cr (VI) Reduction**
+            **Scale-Up of Solar-Driven Interfacial Evaporators for Ammonia Recovery**
 
             Graduate Research · Aug 2025 -- Present
 
-            - Conducted literature review to identify the forms, sources and occurrence, health risks, and drinking water regulations of Chromium; summarized the current technologies and studies for Cr (VI) removal; specified the limitation of current technologies, understood the new technology that is promising to removal Cr (VI) efficiently.
+            - Developed and tested spiral-wound and flat-sheet reactors for ammonia capture in sulfuric acid; evaluated fabrics, spacers, and flow configurations for scale-up.
 
-            - Developed and applied a flow through electrified porous membrane for coupled Cr (VI) reduction and filtration; operated and optimized the electroreduction reactor; quantified the inlet and outlet Cr concentration by ICP-MS; evaluated removal efficiency, energy consumption, process economics and feasibility to scale up.
+            - Conducted solar-simulator tests and ion chromatography analyses to evaluate ammonia recovery and the effects of pH and temperature.
 
-            - Employed EQCM-D to monitor mass adsorption, surface fouling, and interfacial interactions during electroreduction.
-
-    - title: "Project 2: Solar Evaporation for Resource Recovery"
+    - title: "Project 2: Solar Evaporation for Nitrate Recovery"
       table:
         - name: "**2025-Present**"
           value: |
-            **3D interfacial Solar Evaporator for Resource Recovery**
+            **3D Interfacial Solar Evaporator for Nitrate Recovery**
 
             Graduate Research · May 2025 -- Present
 
-            - Explored the mechanism of 3D interfacial carbon-based solar evaporator, focusing on capillary wicking dynamics, and the photothermal conversion under one-sun illumination and real outdoor conditions.
+            - Fabricated GO-based 3D interfacial solar evaporators to enhance photothermal conversion and evaporation performance.
 
-            - Prepared GO nanosheet suspension using the modified Hummers method and coated solar evaporator with the GO suspension to enhance photothermal conversion and evaporation performance.
+            - Performed evaporation tests under one-sun illumination and real outdoor conditions using realistic mixtures and synthetic brackish water; used IC analysis to quantify solution concentrations and evaluate nutrient recovery efficiency.
 
-            - Performed evaporation tests under one sun illumination and real outdoor conditions using realistic mixtures and synthetic brackish water; used IC analysis to quantify solution concentrations and evaluate resource recovery efficiency; proposed a hypothesis to explain the interfacial phenomena; assisted postdoc to design experiments to validate it.
+            - Proposed a hypothesis to explain interfacial phenomena and assisted a postdoc in designing experiments to validate it.
 
     - title: "Project 3: MoS2 Filtration for Cr (VI) Removal"
       table:
@@ -34,13 +32,13 @@
           value: |
             **Redox-Active MoS<sub>2</sub> Filtration System for Cr (VI) Removal**
 
-            Graduate Research · Dec 2024 -- April 2025
+            Graduate Research · Dec 2024 -- Apr 2025
 
-            - Investigated the mechanism of Cr (VI) reduction and removal by MoS<sub>2</sub>, focusing on redox reactions between metal ions and sulfur active sites.
+            - Designed and tested the 3D filtration system using Autodesk Fusion; learned to synthesize 1T and 2H phase MoS<sub>2</sub>.
 
-            - Designed and tested the 3D filtration system by Autodesk Fusion, learned to synthesize 1T and 2H phase MoS<sub>2</sub>.
+            - Performed Rhodamine tracer tests and processed the data; coated MoS<sub>2</sub> inside the 3D filtration column.
 
-            - Performed tracer test using Rhodamine dye and processed data; coated MoS<sub>2</sub> inside the 3D filtration column; learned to operate the MoS<sub>2</sub>-based filtration system by running wastewater that contains Cr (VI); evaluated the removal efficiency and adsorption capacity.
+            - Learned to operate the MoS<sub>2</sub> filtration system with Cr (VI)-containing wastewater and evaluated adsorption capacity.
 
 - group: "***Mentored by Prof. Zhiyong Jason Ren, Princeton University***"
   titles:

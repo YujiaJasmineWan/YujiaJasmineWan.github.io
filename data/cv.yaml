@@ -18,18 +18,19 @@
 - title: Education
   type: time_table
   contents:
-    - name: "2024-Present"
+    - name: "08/2026-Present"
       value: |
-        **Master of Science in Environmental Engineering**
+        **Ph.D. in Civil and Environmental Engineering**
 
         <i class="fas fa-university iconinstitution"></i> University of California, Berkeley – Berkeley, California, United States
 
-        -	GPA: 4.0/ 4.0
-        -	Research Topics:
-          <br>- Electrochemical Heavy Metal Reduction
-          <br>- Solar Evaporation for Nutrient Recovery
-          <br>- Environmental Application of Nanomaterials
-        -	Thesis: ***Electrified porous membrane integrated reduction-filtration system for Cr (VI) removal*** (In preparation)
+    - name: "08/2024-05/2026"
+      value: |
+        **Master of Science in Civil and Environmental Engineering**
+
+        <i class="fas fa-university iconinstitution"></i> University of California, Berkeley – Berkeley, California, United States
+
+        - GPA: 4.0/4.0
 
     - name: "2016-2020"
       value: |
@@ -50,13 +51,13 @@
   type: map
   contents:
     - name: "**Lab Skills**"
-      value: "IC, ICP-MS, UV-Vis, Potentiostat, Potential Control, Amperometry, Cyclic Voltammetry, EQCM-D, 1T and 2H MoS2 Synthesis, GO-based 3D Evaporator Fabrication, Layer-by-Layer Assembly for Membrane Fabrication, Tracer Test, Microscopy, Plate Counting"
+      value: "IC, ICP-MS, UV-Vis, Tabletop SEM, High-resolution SEM, XPS, XRD, 1T and 2H MoS2 Synthesis, GO-based 3D Evaporator Fabrication, Layer-by-Layer Assembly of Membrane Fabrication, Tracer Test, Microscopy"
 
     - name: "**Software Skills**"
-      value: "AutoCAD (flow diagrams), Autodesk Fusion 360 (3D design), ArcGIS (mapping), SPSS (Data Analysis), Python (Hydrology/ Fluid Mechanics), R (Bioinformation), MATLAB, Origin"
+      value: "Generative AI tools (Claude Code, Codex, Gemini, Muse), AutoCAD, SolidWorks, Autodesk Fusion 360 (3D design), ArcGIS, SPSS, Python, R, MATLAB, Origin"
 
     - name: "**Soft Skills**"
-      value: "Project Management and Coordination, Stakeholder Engagement and Partnership Development, Cross Cultural Collaboration, Technical Communication, Data Analysis and Storytelling, Leadership, Time Management and Multitasking, Public Speaking and Presentation, Teaching and Mentoring, Community Outreach"
+      value: "Project Leadership and Coordination, Scientific Communication, Cross Cultural Collaboration, Teaching"
 
     - name: "**Language Skills**"
       value: "English (Proficient), Chinese (Native), Japanese (Intermediate)"
@@ -76,15 +77,17 @@
         UC Berkeley CEE · Part-time · Dec 2024 -- Present <br>
         Berkeley, California, United States · Onsite <br>
 
-        - **Project 1: Electrified Membrane Systerm for Cr (VI) Reduction 08/2025-Present**
-          -	Applied an electrified porous membrane for Cr (VI) reduction and filtration; operated electroreduction reactor, tested the removal efficiency, energy consumption, process economics, feasibility to scale up.
-          -	Employed EQCM-D to monitor mass adsorption, surface fouling, and interfacial interactions during electroreduction.
-        
-        - **Project 2: 3D Solar Evaporator for resource Recovery 05/2025-Present**
-          -	Coated solar evaporator with GO suspension; performed evaporation tests under stimulated/ real outdoor condition using realistic brine water; evaluated nutrient recovery efficiency.
-        
-        - **Project 3: MoS2 Filtration System for Cr (VI) Removal 12/2024-04/2025**
-          -	Deigned the 3D filtration system by Autodesk Fusion; performed tracer test; operated the Redox-Active MoS2 filtration system to remove heavy metal; tested the removal efficiency.
+        - **Project 1: Scale-Up of Solar-Driven Interfacial Evaporators for Ammonia Recovery · 08/2025-Present**
+          - Developed and tested spiral-wound and flat-sheet reactors for ammonia capture in sulfuric acid; evaluated fabrics, spacers, and flow configurations for scale-up.
+          - Conducted solar-simulator tests and ion chromatography analyses to evaluate ammonia recovery and the effects of pH and temperature.
+
+        - **Project 2: 3D Interfacial Solar Evaporator for Nitrate Recovery · 05/2025-Present**
+          - Fabricated GO-based 3D interfacial solar evaporators to enhance photothermal conversion and evaporation performance.
+          - Performed evaporation tests under one-sun illumination and outdoor conditions using realistic mixtures and synthetic brackish water; used IC analysis to evaluate nutrient recovery efficiency and assisted in designing experiments to test interfacial phenomena.
+
+        - **Project 3: Redox-Active MoS2 Filtration System for Cr (VI) Removal · 12/2024-04/2025**
+          - Designed and tested the 3D filtration system using Autodesk Fusion; learned to synthesize 1T and 2H phase MoS2.
+          - Performed Rhodamine tracer tests, coated MoS2 inside the filtration column, operated the system with Cr (VI)-containing wastewater, and evaluated adsorption capacity.
 
 
     - name: "**2024**"
