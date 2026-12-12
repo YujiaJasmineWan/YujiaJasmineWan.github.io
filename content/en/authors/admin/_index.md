@@ -83,10 +83,13 @@ src="images/avatar.jpg"
 desc="Ph.D. Student <br> University of California, Berkeley"
 >}}
 
-Hi! I am a Ph.D. student in Civil and Environmental Engineering at the University of California, Berkeley, working with [Prof. Baoxia Mi](https://ce.berkeley.edu/people/faculty/mi). My research focuses on solar evaporation for nutrient recovery, particularly ammonia recovery.
+Hi! I'm Yujia (Jasmine), a Ph.D. student in Civil and Environmental Engineering at the University of California, Berkeley, working with [Prof. Baoxia Mi](https://ce.berkeley.edu/people/faculty/mi). My research focuses on solar evaporation for nutrient recovery, particularly ammonia recovery, and on scaling these systems from laboratory experiments toward practical applications.
 
-My broader interests include membrane technologies for drinking water treatment and resource recovery, as well as AI and digital twins for environmental engineering and public health. I am also interested in industry applications in wastewater treatment, ESG, and decarbonization toward carbon neutrality.
+I grew up near Shennongjia National Park and the Yangtze River in China. A love of nature, together with seeing how industrial activity affects local environments, drew me to environmental engineering. I want my work to help protect water resources and support the communities that depend on them.
 
+I'm interested in work in water and wastewater treatment, environmental consulting, and sustainability, where I can apply my experience in experimental research, data analysis, and project coordination. My broader interests include membrane technologies for drinking water treatment and resource recovery, and the use of AI and digital twins in environmental engineering and public health. I'm also keen to explore how engineering can support ESG goals and decarbonization toward carbon neutrality.
+
+Outside the lab, I enjoy yoga and dancing, and host academic livestreams on [Bilibili](https://space.bilibili.com/359483232) to exchange ideas with researchers from different backgrounds. I welcome opportunities to learn from and collaborate with people across research and industry. [Let's connect](https://www.linkedin.com/in/yujia-w-bba75b306/) and work toward a cleaner, more sustainable world.
 
 ## &nbsp;
 ## Education
