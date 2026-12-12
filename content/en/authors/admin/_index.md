@@ -89,7 +89,7 @@ Today, that motivation guides my Ph.D. research in Civil and Environmental Engin
 
 That connection between research and practice also draws me to work in water and wastewater treatment, environmental consulting, and sustainability. My broader interests include membrane technologies for drinking water treatment and resource recovery, alongside AI and digital twins for environmental engineering and public health. Across these interests, I hope to contribute to practical environmental solutions that support ESG goals and a transition toward carbon neutrality.
 
-Outside the lab, there is room for movement and conversation: yoga, dancing, and academic livestreams on [Bilibili](https://space.bilibili.com/359483232), where I exchange ideas with researchers from different backgrounds. Good ideas often grow through these encounters. [Let’s connect](https://www.linkedin.com/in/yujia-w-bba75b306/), learn from one another, and work toward a cleaner, more sustainable world.
+Outside the lab, there is room for movement and conversation: yoga, dancing, and academic livestreams on Bilibili, where I exchange ideas with researchers from different backgrounds. Good ideas often grow through these encounters. [Let’s connect](https://www.linkedin.com/in/yujia-w-bba75b306/), learn from one another, and work toward a cleaner, more sustainable world.
 
 ## &nbsp;
 ## Education
