@@ -13,10 +13,10 @@ interests:
 
  
 organizations:
-- name:  University of California
+- name: University of California, Berkeley
   url:  
   
-role: MS 
+role: Ph.D. Student
 
 
 email: "jasminewan@berkeley.edu"
@@ -80,22 +80,17 @@ education:
 
 {{< image  
 src="images/avatar.jpg"  
-desc="MS <br> University of California"  
+desc="Ph.D. Student <br> University of California, Berkeley"
 >}}
 
-Hi! I am a second-year master student in Civil and Environmental Engineering at the University of California, Berkeley mentored by [Prof. Baoxia Mi](https://ce.berkeley.edu/people/faculty/mi) and Dr. Wenli Jiang.
+Hi! I am a Ph.D. student in Civil and Environmental Engineering at the University of California, Berkeley, working with [Prof. Baoxia Mi](https://ce.berkeley.edu/people/faculty/mi). My research focuses on solar evaporation for nutrient recovery, particularly ammonia recovery.
 
-My research experience covers water treatment, decarbonization and environmental economics. My research interest lies in studying physicochemical and biological process such as electrochemical and photocatalytic process, solar evaporation, membrane separation, nanocatalysis, biotransformation and biodegradation to enable desalination, water reuse, nutrient/ energy recovery, and public health protection. I'm also interested in transport and interfacial phenomena, non-target screening for the occurrence and fate of emerging contaminants, like PFAS, and exploring in decarbonization, AI, and digital twins. 
-
-I am currently involved in two projects. One project focuses on developing 3D interfacial solar evaporator for nutrient recovery. Another project explores an electrified porous membrane system for Cr (VI) reduction. While gaining hands-on experience in lab, I am also strengthening my theoretical foundation by taking electronic materials characterization and auditing electrochemistry. At a broader level, I studied UNEP reports, EPA strategic plans, NAWI roadmaps and figured out the underlying priorities guiding environmental research. In addition, I enjoy reading a broad range of papers, which helps me identify limitations of current science and technologies, and envision future direction.
-
-I am also open to industry. Growing up near Shennongjia National Park and the Yangtze River in China, I am passionate about advancing sustainable environmental solutions across water, energy, and resource systems. Therefore, I am seeking roles as a process engineer or environmental consultant/scientist. With skills in project management, data analysis, and technical communication, I aim to bridge science and engineering to create efficient real-world impacts.
-
-In my free time, I enjoy yoga and dancing. I am also an academic live streamer on Chinese social media “BiliBili” (check [here](https://space.bilibili.com/359483232)). Talented scholars from all over the world gather here, discussing novel theories and advanced technologies in English. I’d like to connect and exchange ideas. Let’s make a change together!
+My broader interests include membrane technologies for drinking water treatment and resource recovery, as well as AI and digital twins for environmental engineering and public health. I am also interested in industry applications in wastewater treatment, ESG, and decarbonization toward carbon neutrality.
 
 
 ## &nbsp;
 ## Education
 
-**M.S.** in Civil and Environmental Engineering, University of California, Berkeley (anticipated 2026)<br>
+**Ph.D.** in Civil and Environmental Engineering, University of California, Berkeley (08/2026–Present)<br>
+**M.S.** in Civil and Environmental Engineering, University of California, Berkeley (2026)<br>
 **B.E.** in Environmental Engineering, Hubei University (2020)
