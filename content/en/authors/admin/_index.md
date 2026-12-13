@@ -95,6 +95,6 @@ Outside the lab, there is room for movement and conversation: yoga, dancing, and
 ## Education
 
 **Ph.D.** in Civil and Environmental Engineering, University of California, Berkeley (08/2026–Present)<br>
-Minors: Materials Science and Mechanical Engineering<br>
+<span style="display: inline-block; margin-left: 3.5em;">Minors: Materials Science and Mechanical Engineering</span><br>
 **M.S.** in Civil and Environmental Engineering, University of California, Berkeley (08/2024–08/2026)<br>
 **B.E.** in Environmental Engineering, Hubei University (2020)
