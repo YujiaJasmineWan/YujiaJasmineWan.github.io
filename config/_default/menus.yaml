@@ -21,7 +21,7 @@ main:
 
   - name: Work
     url: 'work'
-    weight: 70
+    weight: 40
 
 
   - name: Publications
